@@ -1,0 +1,10 @@
+torch
+transformers
+sentencepiece
+nltk
+spacy
+language-tool-python
+sentence-transformers
+pandas
+matplotlib
+rouge-score
